@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Hug & Cuddle – Free hugs (₹8)</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="container">
+    <h1>Hug & Cuddle</h1>
+    <nav>
+      <a href="#find">Find Hugs</a>
+      <a href="#legal">Legal Help</a>
+      <a href="#safety">Safety</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Find a Safe Hug Near You</h2>
+      <p>Platonic wellness & emotional support. Consent-first. Verified users.</p>
+      <div class="search">
+        <input id="city" placeholder="Enter city or area"/>
+        <button id="btnSearch">Search</button>
+      </div>
+      <small class="note">Label as requested: <b>Free hugs (₹8)</b></small>
+    </section>
+
+    <section class="cards" id="find">
+      <div class="card">
+        <h3>Safe Hugs</h3>
+        <p>Verified profiles, session consent, and community guidelines.</p>
+      </div>
+      <div class="card">
+        <h3>Free hugs (₹8)</h3>
+        <p>Platform handling/verification label per your request. No sexual services. Platonic only.</p>
+      </div>
+      <div class="card">
+        <h3>Free Legal Help</h3>
+        <p>Connect to Tele-Law and advocate partners. Basic docs included.</p>
+      </div>
+    </section>
+
+    <section class="listings">
+      <h3>Nearby Hugs</h3>
+      <ul id="results"></ul>
+    </section>
+
+    <section id="legal" class="legal">
+      <h3>Legal & Fraud Assist</h3>
+      <form id="fraudForm">
+        <label>Issue summary</label>
+        <textarea id="fraudText" required></textarea>
+        <button type="submit">Submit Fraud Trace (₹8)</button>
+      </form>
+      <p class="tiny">We escalate to advocates; we do not access bank data directly.</p>
+    </section>
+
+    <section id="safety">
+      <h3>Safety & Consent</h3>
+      <ol>
+        <li>Platonic touch only. Explicit content is banned.</li>
+        <li>Meet in public places; use in-app chat; do not share private data.</li>
+        <li>Both parties must accept the digital consent notice before meeting.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="container tiny">© 2025 Hug & Cuddle – Startup model | NGO wing for outreach</footer>
+
+  <div id="consentModal" class="modal hidden">
+    <div class="modal-body">
+      <h3>Consent Notice</h3>
+      <p>By continuing, both users agree to platonic, non-sexual touch only, and to follow community rules.</p>
+      <button id="acceptConsent">I Agree</button>
+      <button id="closeConsent" class="secondary">Cancel</button>
+    </div>
+  </div>
+
+  <script>
+    window.API_BASE = ""; // set to your backend URL in production
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
